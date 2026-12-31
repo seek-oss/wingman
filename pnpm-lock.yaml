@@ -179,8 +179,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-pnpmfileChecksum: sha256-vsOV5K1gLr9GLV+pAz0hiUoXvuMeWtyvtw6i0QZhc5c=
-
 importers:
 
   .:
@@ -210,8 +208,8 @@ importers:
         specifier: 12.1.0
         version: 12.1.0(graphql@17.0.2)
       '@skuba-lib/changesets-changelog':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 2.0.0
+        version: 2.0.0
       concurrently:
         specifier: 10.0.6
         version: 10.0.6
@@ -1064,6 +1062,10 @@ packages:
   '@changesets/get-github-info@0.8.0':
     resolution: {integrity: sha512-cRnC+xdF0JIik7coko3iUP9qbnfi1iJQ3sAa6dE+Tx3+ET8bjFEm63PA4WEohgjYcmsOikPHWzPsMWWiZmntOQ==}
 
+  '@changesets/get-github-info@1.0.1':
+    resolution: {integrity: sha512-ifLQCky/ZtDgZ4xCiUMjnLZSJ8xk52iIzMJbBBPlZWjr2CiTNTaTDddIVWKicrUAdWuLWL7PUw2fNa1yPwLpIg==}
+    engines: {node: ^22.11 || ^24 || >=26}
+
   '@changesets/get-release-plan@4.0.16':
     resolution: {integrity: sha512-2K5Om6CrMPm45rtvckfzWo7e9jOVCKLCnXia5eUPaURH7/LWzri7pK1TycdzAuAtehLkW7VPbWLCSExTHmiI6g==}
 
@@ -1093,6 +1095,10 @@ packages:
 
   '@changesets/types@6.1.0':
     resolution: {integrity: sha512-rKQcJ+o1nKNgeoYRHKOS07tAMNd3YSN0uHaJOZYjBAgxfV7TUE7JE+z4BzZdQwb5hKaYbayKN5KrYV7ODb2rAA==}
+
+  '@changesets/types@7.1.0':
+    resolution: {integrity: sha512-UmpOTft7EIMCJRpLy5oy8rLNXdyhTBMMOaNi5t4B/2zEiluyys3pKc1jBXDE22SXmmwMgKtJ/m2qxgD/w1iJJA==}
+    engines: {node: ^22.11 || ^24 || >=26}
 
   '@changesets/write@0.4.0':
     resolution: {integrity: sha512-CdTLvIOPiCNuH71pyDu3rA+Q0n65cmAbXnwWH84rKGiFumFzkmHNT8KHTMEchcxN+Kl8I54xGUhJ7l3E7X396Q==}
@@ -3101,9 +3107,9 @@ packages:
       react: ^18.0.0 || ^19.0.0
       vite: ^8.0.0
 
-  '@skuba-lib/changesets-changelog@1.0.1':
-    resolution: {integrity: sha512-UqESCamXhB2ExPWrc5Vu33NCPTso9PUG0atQ95+nhqKJ58vlPrGqKMF9LBXmY5/I5UR15lng2ckNOvrwNhR++A==}
-    engines: {node: '>=24'}
+  '@skuba-lib/changesets-changelog@2.0.0':
+    resolution: {integrity: sha512-ezbAaR7EcsVudjfHeUooxszXGbOaAOmYzbOOfH/3BZRnv0HcHjllUiosY8dH2cqcCQQGo2wJ/eXwfj9pOyTUiw==}
+    engines: {node: '>=22.14.0'}
     hasBin: true
 
   '@standard-schema/spec@1.1.0':
@@ -9553,6 +9559,10 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
+  '@changesets/get-github-info@1.0.1':
+    dependencies:
+      dataloader: 2.2.3
+
   '@changesets/get-release-plan@4.0.16':
     dependencies:
       '@changesets/assemble-release-plan': 6.0.10
@@ -9606,6 +9616,8 @@ snapshots:
   '@changesets/types@4.1.0': {}
 
   '@changesets/types@6.1.0': {}
+
+  '@changesets/types@7.1.0': {}
 
   '@changesets/write@0.4.0':
     dependencies:
@@ -11514,11 +11526,10 @@ snapshots:
       react: 19.3.1
       vite: 8.0.9(@types/node@25.6.0)(esbuild@0.28.0)(jiti@2.6.1)(terser@5.46.1)(yaml@2.8.3)
 
-  '@skuba-lib/changesets-changelog@1.0.1':
+  '@skuba-lib/changesets-changelog@2.0.0':
     dependencies:
-      '@changesets/get-github-info': 0.8.0
-    transitivePeerDependencies:
-      - encoding
+      '@changesets/get-github-info': 1.0.1
+      '@changesets/types': 7.1.0
 
   '@standard-schema/spec@1.1.0': {}
 
